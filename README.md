@@ -1,1 +1,1 @@
-# sistema-cadastro-alunos
+programa feito python para gerenciar alunos via menu no terminal usando Try, usando listas, dicionários, funções e tratamento de erros.
